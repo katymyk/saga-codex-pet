@@ -1,5 +1,9 @@
 # Saga — Codex Pet
 
+<p align="center">
+  <img src="saga-cover.png" alt="Saga — Codex Pet" width="100%">
+</p>
+
 Saga is a soft ivory-white Japanese Spitz desktop companion with a curious,
 friendly personality.
 
